@@ -3,7 +3,7 @@
 <head>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Resume</title>
+   <title>Curriculum Vitae · Barrett Flowers</title>
 
    <style>
 @import url('https://cdn.jsdelivr.net/npm/@fontsource/iosevka@5.3.0/index.css');
@@ -70,7 +70,24 @@ h2 {
 }
 
 h3 {
-   margin-bottom: 5px;
+   margin: 12px 0 4px;
+   font-size: 1em;
+}
+
+.entry {
+   display: flex;
+   justify-content: space-between;
+   align-items: baseline;
+   gap: 12px;
+}
+
+.date {
+   font-style: italic;
+   white-space: nowrap;
+}
+
+section > p {
+   margin: 0 0 6px;
 }
 
 ul {
@@ -144,17 +161,8 @@ footer a:hover {
 		 <p>✈ Greater Indianapolis Area | mail@barrettjflowers.dev | <a href="https://barrettjflowers.dev">barrettjflowers.dev</a></p>
       </header>
       <section>
-		 <p>
-		 Systems-focused developer who thrives on creative problem-solving,
-		 building simple and reliable tools, and participating in team camaraderie.
-		 In my element when researching team challenges and designing streamlined
-		 solutions that optimize workflows. I believe that purposeful engineering
-		 and collaboration are integral to meaningful results.
-      </section>
-      <section>
-         <h2>work experience</h2>
-         <h3>Indyhost.net, Inc.</h3>
-         <p><em>2021 - Present</em></p>
+         <h2>experience</h2>
+         <div class="entry"><h3>Indyhost.net, Inc.</h3><span class="date">2021 – Present</span></div>
          <ul>
             <li>Build and maintain CI/CD pipelines with agentic workflows for automated QA testing and deployments.</li>
             <li>Build and deploy a JVM-based credit card terminal proxy service (Indygateway Pax Connector).</li>
@@ -162,51 +170,52 @@ footer a:hover {
             <li>Build and debug Chrome extensions for POS systems and dual-pricing label integrations.</li>
             <li>Migrate and maintain local and cloud-hosted servers, including WordPress environments; install POS systems and support clients across development, QA, and troubleshooting.</li>
          </ul>
-         <h3>Low Voltage Installations</h3>
-         <p><em>2020 - 2021</em></p>
+         <div class="entry"><h3>Low Voltage Installations</h3><span class="date">2020 – 2021</span></div>
          <ul>
             <li>Install and configure low voltage systems for commercial applications.</li>
             <li>Install PoE appliances, network switches, security cameras, and more.</li>
          </ul>
-         <h3>Freelance Photography</h3>
-         <p><em>2017 - Present</em> · <a href="https://barrettjflowers.dev/vault/photography.html#1">Portfolio</a></p>
+         <div class="entry"><h3>Freelance Photography · <a href="https://barrettjflowers.dev/vault/photography.html#1">Portfolio</a></h3><span class="date">2017 – Present</span></div>
+      </section>
+      <section>
+         <h2>projects</h2>
+         <div class="entry"><h3>Office Migration · <a href="https://www.primetrustcu.com/">Prime Trust Financial Credit Union</a></h3><span class="date">Dec 2026</span></div>
+         <p>Office migration to the new Yorktown, Indiana location.</p>
+         <div class="entry"><h3>EBCDIC Decoding · <a href="https://www.primetrustcu.com/">Prime Trust Financial Credit Union</a></h3><span class="date">Apr 2026</span></div>
+         <p>EBCDIC data decoding work.</p>
+         <div class="entry"><h3><a href="https://github.com/barrettjflowers/betterpwa">BetterPWA</a></h3><span class="date">Apr 2026 – May 2026</span></div>
+         <p>Native Swift wrappers for PWAs.</p>
+         <div class="entry"><h3><a href="https://github.com/barrettjflowers/biblia.ctx">Biblia.ctx</a></h3><span class="date">Jan 2026 – Present</span></div>
+         <p>Quick anthropological context.</p>
+         <div class="entry"><h3><a href="https://indyhost.net/indygateway/">Indygateway</a></h3><span class="date">2021 – Present</span></div>
+         <p>POS software. Deployments, bug fixes, and infrastructure.</p>
+         <div class="entry"><h3><a href="https://github.com/barrettjflowers/gravesite-locator">Gravesite Locator</a></h3><span class="date">2021</span></div>
+         <p>Capstone project for CNIT 27200, Database Fundamentals.</p>
       </section>
       <section>
          <h2>education</h2>
+         <div class="entry"><h3>Purdue Polytechnic</h3><span class="date">2019 – 2021</span></div>
          <ul>
-            <h3>Purdue Polytechnic</h3>
-			<p><em>2019 - 2021</em></p>
             <li>CNIT 15500 | Object-Oriented Programming</li>
             <li>CNIT 15501 | Software Development Concepts</li>
             <li>CNIT 27200 | Database Fundamentals</li>
             <li>OLS 27400 | Applied Leadership</li>
-            <h3>Certifications</h3>
-            <li> <a href="https://www.coursera.org/account/accomplishments/verify/LJYM8J43ZHJS">Crash Course on Python
-               </a></li>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/MZV3ZDUR6XR9">Technical Support
-                  Fundamentals</a></li>
+         </ul>
+      </section>
+      <section>
+         <h2>certifications</h2>
+         <ul>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/LJYM8J43ZHJS">Crash Course on Python</a> · Coursera</li>
+            <li><a href="https://www.coursera.org/account/accomplishments/verify/MZV3ZDUR6XR9">Technical Support Fundamentals</a> · Coursera</li>
          </ul>
       </section>
       <section>
          <h2>skills</h2>
-         <p><strong>Languages:</strong> Rust, Java, JavaScript, Python, Bash</p>
+         <p><strong>Languages:</strong> Rust, Java, JavaScript, Python, Swift, Bash</p>
          <p><strong>Frameworks:</strong> React, Svelte, Leptos, Axum, JavaFX</p>
          <p><strong>DevOps:</strong> CI/CD, Agentic QA &amp; Deploys, Docker, Terraform, Git</p>
          <p><strong>Media:</strong> DaVinci Resolve, Kdenlive, Premiere, Lightroom</p>
       </section>
-      <section>
-         <h2>projects</h2>
-         <ul>
-            <li><a href="https://indyhost.net/indygateway/">Indygateway</a></li>
-            <li><a href="https://github.com/barrettjflowers/biblia.ctx">Biblia.ctx</a></li>
-            <li><a href="https://github.com/barrettjflowers/betterpwa">BetterPWA</a></li>
-            <li><a href="https://github.com/barrettjflowers/gravesite-locator">Gravesite Locator</a></li>
-         </ul>
-      </section>
-	  <section>
-		  <h2>references</h2>
-			<p><em>Available upon request</em></p>
-	  </section>
 <footer>
    <p><a href="https://barrettjflowers.dev">barrettjflowers.dev</a> <a
          href="https://github.com/barrettjflowers/">github.com/barrettjflowers </a>
